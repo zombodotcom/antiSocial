@@ -19,7 +19,7 @@ Open the URL shown (e.g. http://localhost:5173). To build for production:
 npm run build
 ```
 
-Static output is in `dist/` (e.g. deploy to GitHub Pages or Netlify).
+Static output is in `dist/`. Deploy to Netlify by connecting your repo (the `netlify.toml` is already configured), or run `netlify deploy` from the CLI.
 
 ## What’s in the app
 
